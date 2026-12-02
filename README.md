@@ -143,7 +143,7 @@ Interpretabilidad con **SHAP** para identificar por qué el algoritmo clasifica 
 ### Opción B — Entorno local
 
 ```bash
-git clone https://github.com/tu-org/allercure-latam.git
+git clone https://github.com/AngelTroncoso/Alergias
 cd allercure-latam
 python -m venv venv
 source venv/bin/activate        # Linux/Mac
@@ -318,7 +318,7 @@ Si usas este pipeline en tu investigación:
   title     = {AllerCure-LATAM: Pipeline computacional para la cura de alergias a ácaros en Latinoamérica},
   author    = {Equipo AllerCure-LATAM},
   year      = {2025},
-  url       = {https://github.com/tu-org/allercure-latam},
+  url       = {https://github.com/AngelTroncoso/Alergias},
   note      = {Desarrollado en el marco de Hackathon LATAM Biotech}
 }
 ```
