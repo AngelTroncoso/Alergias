@@ -1,0 +1,5 @@
+{
+  "name": "AllerCure-LATAM",
+  "description": "Pipeline computacional traslacional para mapeo de epítopos, análisis estructural PDB, diseño CRISPR-Cas9 y predicción clínica ML de inmunoterapia contra ácaros en Latinoamérica.",
+  "requestFramePermissions": []
+}
